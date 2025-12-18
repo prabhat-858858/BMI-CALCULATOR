@@ -1,0 +1,14 @@
+/* #tex{
+  display:inline;
+}
+/* .inp{
+  display:block;
+} */ 
+body{
+  background-color: grey;
+}
+#button{
+  height:20px;
+  width:100px
+
+}
